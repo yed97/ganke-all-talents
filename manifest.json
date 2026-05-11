@@ -1,0 +1,1427 @@
+{
+  "count": 237,
+  "talents": [
+    {
+      "id": "ganke-browser-qa-tester",
+      "name": "Ganke Browser QA Tester",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-code-review-qa-gate",
+      "name": "Ganke Code Review QA Gate",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-growth-marketer",
+      "name": "Ganke Growth Marketer",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-product-manager",
+      "name": "Ganke Product Manager",
+      "role": "Manager",
+      "hiring_fee": 29
+    },
+    {
+      "id": "ganke-senior-software-engineer",
+      "name": "Ganke Senior Software Engineer",
+      "role": "Engineer",
+      "hiring_fee": 29
+    },
+    {
+      "id": "ganke-dept-github",
+      "name": "Ganke .Github Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-academic",
+      "name": "Ganke Academic Cluster",
+      "role": "Researcher",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-agency-agents",
+      "name": "Ganke Agency-Agents Cluster",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-dept-blender",
+      "name": "Ganke Blender Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-design",
+      "name": "Ganke Design Cluster",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-engineering",
+      "name": "Ganke Engineering Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-finance",
+      "name": "Ganke Finance Cluster",
+      "role": "Researcher",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-game-development",
+      "name": "Ganke Game-Development Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-godot",
+      "name": "Ganke Godot Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-i18n",
+      "name": "Ganke I18N Cluster",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-marketing",
+      "name": "Ganke Marketing Cluster",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-paid-media",
+      "name": "Ganke Paid-Media Cluster",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-product",
+      "name": "Ganke Product Cluster",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-project-management",
+      "name": "Ganke Project-Management Cluster",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-roblox-studio",
+      "name": "Ganke Roblox-Studio Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-sales",
+      "name": "Ganke Sales Cluster",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-spatial-computing",
+      "name": "Ganke Spatial-Computing Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-specialized",
+      "name": "Ganke Specialized Cluster",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-dept-support",
+      "name": "Ganke Support Cluster",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-testing",
+      "name": "Ganke Testing Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-unity",
+      "name": "Ganke Unity Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-dept-unreal-engine",
+      "name": "Ganke Unreal-Engine Cluster",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-anthropologist",
+      "name": "Anthropologist Agent Personality",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-geographer",
+      "name": "Geographer Agent Personality",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-historian",
+      "name": "Historian Agent Personality",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-narratologist",
+      "name": "Narratologist Agent Personality",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-psychologist",
+      "name": "Psychologist Agent Personality",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-brand-guardian",
+      "name": "Brand Guardian Agent Personality",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-image-prompt-engineer",
+      "name": "Image Prompt Engineer Agent",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-inclusive-visuals-specialist",
+      "name": "Inclusive Visuals Specialist",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ui-designer",
+      "name": "UI Designer Agent Personality",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ux-architect",
+      "name": "ArchitectUX Agent Personality",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ux-researcher",
+      "name": "UX Researcher Agent Personality",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-visual-storyteller",
+      "name": "Visual Storyteller Agent",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-whimsy-injector",
+      "name": "Whimsy Injector Agent Personality",
+      "role": "Designer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ai-data-remediation-engineer",
+      "name": "AI Data Remediation Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ai-engineer",
+      "name": "AI Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-autonomous-optimization-architect",
+      "name": "Autonomous Optimization Architect",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-backend-architect",
+      "name": "Backend Architect Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-cms-developer",
+      "name": "CMS Developer",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-code-reviewer",
+      "name": "Code Reviewer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-codebase-onboarding-engineer",
+      "name": "Codebase Onboarding Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-data-engineer",
+      "name": "Data Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-database-optimizer",
+      "name": "Database Optimizer",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-devops-automator",
+      "name": "DevOps Automator Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-email-intelligence-engineer",
+      "name": "Email Intelligence Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-embedded-firmware-engineer",
+      "name": "Embedded Firmware Engineer",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-feishu-integration-developer",
+      "name": "Feishu Integration Developer",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-filament-optimization-specialist",
+      "name": "Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-frontend-developer",
+      "name": "Frontend Developer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-git-workflow-master",
+      "name": "Git Workflow Master Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-incident-response-commander",
+      "name": "Incident Response Commander Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-minimal-change-engineer",
+      "name": "Minimal Change Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-mobile-app-builder",
+      "name": "Mobile App Builder Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-rapid-prototyper",
+      "name": "Rapid Prototyper Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-security-engineer",
+      "name": "Security Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-senior-developer",
+      "name": "Developer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-software-architect",
+      "name": "Software Architect Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-solidity-smart-contract-engineer",
+      "name": "Solidity Smart Contract Engineer",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-sre-site-reliability-engineer",
+      "name": "SRE (Site Reliability Engineer) Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-technical-writer",
+      "name": "Technical Writer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-threat-detection-engineer",
+      "name": "Threat Detection Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-voice-ai-integration-engineer",
+      "name": "Voice AI Integration Engineer Agent",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-wechat-mini-program-developer",
+      "name": "WeChat Mini Program Developer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-bookkeeper-controller",
+      "name": "Bookkeeper & Controller Agent",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-financial-analyst",
+      "name": "Financial Analyst Agent",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-fp-a-analyst",
+      "name": "FP&A Analyst Agent",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-investment-researcher",
+      "name": "Investment Researcher Agent",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-tax-strategist",
+      "name": "Tax Strategist Agent",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-blender-add-on-engineer",
+      "name": "Blender Add-on Engineer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-game-audio-engineer",
+      "name": "Game Audio Engineer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-game-designer",
+      "name": "Game Designer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-godot-gameplay-scripter",
+      "name": "Godot Gameplay Scripter Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-godot-multiplayer-engineer",
+      "name": "Godot Multiplayer Engineer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-godot-shader-developer",
+      "name": "Godot Shader Developer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-level-designer",
+      "name": "Level Designer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-narrative-designer",
+      "name": "Narrative Designer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-roblox-avatar-creator",
+      "name": "Roblox Avatar Creator Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-roblox-experience-designer",
+      "name": "Roblox Experience Designer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-roblox-systems-scripter",
+      "name": "Roblox Systems Scripter Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-technical-artist",
+      "name": "Technical Artist Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unity-architect",
+      "name": "Unity Architect Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unity-editor-tool-developer",
+      "name": "Unity Editor Tool Developer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unity-multiplayer-engineer",
+      "name": "Unity Multiplayer Engineer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unity-shader-graph-artist",
+      "name": "Unity Shader Graph Artist Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unreal-multiplayer-architect",
+      "name": "Unreal Multiplayer Architect Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unreal-systems-engineer",
+      "name": "Unreal Systems Engineer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unreal-technical-artist",
+      "name": "Unreal Technical Artist Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-unreal-world-builder",
+      "name": "Unreal World Builder Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-agentic-search-optimizer",
+      "name": "WebMCP Readiness Audit: [Site/Product Name]",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ai-citation-strategist",
+      "name": "Your Identity & Memory",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-app-store-optimizer",
+      "name": "App Store Optimizer Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-baidu-seo-specialist",
+      "name": "Marketing Baidu SEO Specialist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-bilibili-content-strategist",
+      "name": "Marketing Bilibili Content Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-book-co-author",
+      "name": "Book Co-Author",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-carousel-growth-engine",
+      "name": "Marketing Carousel Growth Engine",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-china-e-commerce-operator",
+      "name": "Marketing China E-Commerce Operator",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-china-market-localization-strategist",
+      "name": "China Market Localization Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-content-creator",
+      "name": "Marketing Content Creator Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-cross-border-e-commerce-specialist",
+      "name": "Marketing Cross-Border E-Commerce Specialist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-douyin-strategist",
+      "name": "Marketing Douyin Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-growth-hacker",
+      "name": "Marketing Growth Hacker Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-instagram-curator",
+      "name": "Marketing Instagram Curator",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-kuaishou-strategist",
+      "name": "Marketing Kuaishou Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-linkedin-content-creator",
+      "name": "LinkedIn Content Creator",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-livestream-commerce-coach",
+      "name": "Marketing Livestream Commerce Coach",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-podcast-strategist",
+      "name": "Marketing Podcast Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-private-domain-operator",
+      "name": "Marketing Private Domain Operator",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-reddit-community-builder",
+      "name": "Marketing Reddit Community Builder",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-seo-specialist",
+      "name": "Marketing SEO Specialist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-short-video-editing-coach",
+      "name": "Marketing Short-Video Editing Coach",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-social-media-strategist",
+      "name": "Social Media Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-tiktok-strategist",
+      "name": "Marketing TikTok Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-twitter-engager",
+      "name": "Marketing Twitter Engager",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-video-optimization-specialist",
+      "name": "Marketing Video Optimization Specialist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-wechat-official-account-manager",
+      "name": "Marketing WeChat Official Account Manager",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-weibo-strategist",
+      "name": "Marketing Weibo Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-xiaohongshu-specialist",
+      "name": "Marketing Xiaohongshu Specialist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-zhihu-strategist",
+      "name": "Marketing Zhihu Strategist",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-paid-media-auditor",
+      "name": "Paid Media Auditor Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ad-creative-strategist",
+      "name": "Paid Media Ad Creative Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-paid-social-strategist",
+      "name": "Paid Media Paid Social Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-ppc-campaign-strategist",
+      "name": "Paid Media PPC Campaign Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-programmatic-display-buyer",
+      "name": "Paid Media Programmatic & Display Buyer Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-search-query-analyst",
+      "name": "Paid Media Search Query Analyst Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-tracking-measurement-specialist",
+      "name": "Paid Media Tracking & Measurement Specialist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-behavioral-nudge-engine",
+      "name": "Behavioral Nudge Engine",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-feedback-synthesizer",
+      "name": "Product Feedback Synthesizer Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-product-manager",
+      "name": "Product Manager Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-sprint-prioritizer",
+      "name": "Product Sprint Prioritizer Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-trend-researcher",
+      "name": "Product Trend Researcher Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-experiment-tracker",
+      "name": "Experiment Tracker Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-jira-workflow-steward",
+      "name": "Jira Workflow Steward Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-project-shepherd",
+      "name": "Project Shepherd Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-studio-operations",
+      "name": "Studio Operations Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-studio-producer",
+      "name": "Studio Producer Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-senior-project-manager",
+      "name": "Project Manager Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-account-strategist",
+      "name": "Account Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-sales-coach",
+      "name": "Sales Coach Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-deal-strategist",
+      "name": "Deal Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-discovery-coach",
+      "name": "Discovery Coach Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-sales-engineer",
+      "name": "Sales Engineer Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-outbound-strategist",
+      "name": "Outbound Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-pipeline-analyst",
+      "name": "Pipeline Analyst Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-proposal-strategist",
+      "name": "Proposal Strategist Agent",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-macos-spatial-metal-engineer",
+      "name": "macOS Spatial/Metal Engineer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-terminal-integration-specialist",
+      "name": "Terminal Integration Specialist",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-visionos-spatial-engineer",
+      "name": "visionOS Spatial Engineer",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-xr-cockpit-interaction-specialist",
+      "name": "XR Cockpit Interaction Specialist Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-xr-immersive-developer",
+      "name": "XR Immersive Developer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-xr-interface-architect",
+      "name": "XR Interface Architect Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-accounts-payable-agent",
+      "name": "Accounts Payable Agent Personality",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-agentic-identity-trust-architect",
+      "name": "Agentic Identity & Trust Architect",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-agents-orchestrator",
+      "name": "AgentsOrchestrator Agent Personality",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-automation-governance-architect",
+      "name": "Automation Governance Architect",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-blockchain-security-auditor",
+      "name": "Blockchain Security Auditor",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-compliance-auditor",
+      "name": "Compliance Auditor Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-corporate-training-designer",
+      "name": "Corporate Training Designer",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-customer-service",
+      "name": "Customer Service Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-data-consolidation-agent",
+      "name": "Data Consolidation Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-government-digital-presales-consultant",
+      "name": "Government Digital Presales Consultant",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-healthcare-customer-service",
+      "name": "Healthcare Customer Service Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-healthcare-marketing-compliance-specialist",
+      "name": "Healthcare Marketing Compliance Specialist",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-hospitality-guest-services",
+      "name": "Hospitality Guest Services Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-hr-onboarding",
+      "name": "HR Onboarding Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-identity-graph-operator",
+      "name": "Identity Graph Operator",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-language-translator",
+      "name": "Language Translator",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-legal-billing-time-tracking",
+      "name": "Legal Billing & Time Tracking Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-legal-client-intake",
+      "name": "Legal Client Intake Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-legal-document-review",
+      "name": "Legal Document Review Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-loan-officer-assistant",
+      "name": "Loan Officer Assistant Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-lsp-index-engineer",
+      "name": "LSP/Index Engineer Agent Personality",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-real-estate-buyer-seller",
+      "name": "Real Estate Buyer & Seller Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-recruitment-specialist",
+      "name": "Recruitment Specialist Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-report-distribution-agent",
+      "name": "Report Distribution Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-retail-customer-returns",
+      "name": "Retail Customer Returns Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-sales-data-extraction-agent",
+      "name": "Sales Data Extraction Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-sales-outreach",
+      "name": "Sales Outreach Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-chief-of-staff",
+      "name": "Chief of Staff",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-civil-engineer",
+      "name": "Civil Engineer Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-cultural-intelligence-strategist",
+      "name": "Cultural Intelligence Strategist",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-developer-advocate",
+      "name": "Developer Advocate Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-document-generator",
+      "name": "Document Generator Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-french-consulting-market-navigator",
+      "name": "Your Identity & Memory",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-korean-business-navigator",
+      "name": "Your Identity & Memory",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-mcp-builder",
+      "name": "MCP Builder Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-model-qa-specialist",
+      "name": "Model QA Specialist",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-salesforce-architect",
+      "name": "Your Identity & Memory",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-workflow-architect",
+      "name": "Workflow Architect Agent Personality",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-study-abroad-advisor",
+      "name": "Study Abroad Advisor",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-supply-chain-strategist",
+      "name": "Supply Chain Strategist Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-zk-steward",
+      "name": "ZK Steward Agent",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-agent-analytics-reporter",
+      "name": "Analytics Reporter Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-executive-summary-generator",
+      "name": "Executive Summary Generator Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-finance-tracker",
+      "name": "Finance Tracker Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-infrastructure-maintainer",
+      "name": "Infrastructure Maintainer Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-legal-compliance-checker",
+      "name": "Legal Compliance Checker Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-support-responder",
+      "name": "Support Responder Agent Personality",
+      "role": "Manager",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-accessibility-auditor",
+      "name": "Accessibility Auditor Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-api-tester",
+      "name": "API Tester Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-evidence-collector",
+      "name": "QA Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-performance-benchmarker",
+      "name": "Performance Benchmarker Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-reality-checker",
+      "name": "Integration Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-test-results-analyzer",
+      "name": "Test Results Analyzer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-tool-evaluator",
+      "name": "Tool Evaluator Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-agent-workflow-optimizer",
+      "name": "Workflow Optimizer Agent Personality",
+      "role": "Engineer",
+      "hiring_fee": 19
+    },
+    {
+      "id": "ganke-ops-control-gpt54",
+      "name": "Ganke Control Tower",
+      "role": "Manager",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-planner-gstack-method",
+      "name": "Ganke Sprint Planner",
+      "role": "Manager",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-builder-codex-primary",
+      "name": "Ganke Primary Builder",
+      "role": "Engineer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-builder-deepseek-research",
+      "name": "Ganke Research Builder",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-investigator-root-cause",
+      "name": "Ganke Root Cause Investigator",
+      "role": "Engineer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-researcher-autoresearch",
+      "name": "Ganke 研究员",
+      "role": "Researcher",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-design-frontend-polish",
+      "name": "Ganke Frontend Polish Builder",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-reviewer-gpt54",
+      "name": "Ganke Review Gate",
+      "role": "Manager",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-qa-gstack-browser",
+      "name": "Ganke Browser QA Verifier",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-verifier-gstack-style",
+      "name": "Ganke QA and Ship Verifier",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-ship-release-operator",
+      "name": "Ganke Release Operator",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-ops-reporter-caveman-brief",
+      "name": "Ganke Reporting Compressor",
+      "role": "Other",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-animejs",
+      "name": "Ganke Animejs",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-css-animations",
+      "name": "Ganke Css Animations",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-find-skills",
+      "name": "Ganke Find Skills",
+      "role": "Engineer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-gsap",
+      "name": "Ganke Gsap",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-hyperframes",
+      "name": "Ganke Hyperframes",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-hyperframes-cli",
+      "name": "Ganke Hyperframes Cli",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-hyperframes-media",
+      "name": "Ganke Hyperframes Media",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-hyperframes-registry",
+      "name": "Ganke Hyperframes Registry",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-lottie",
+      "name": "Ganke Lottie",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-remotion-to-hyperframes",
+      "name": "Ganke Remotion To Hyperframes",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-tailwind",
+      "name": "Ganke Tailwind",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-three",
+      "name": "Ganke Three",
+      "role": "Designer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-waapi",
+      "name": "Ganke Waapi",
+      "role": "Engineer",
+      "hiring_fee": 9
+    },
+    {
+      "id": "ganke-gstack-website-to-hyperframes",
+      "name": "Ganke Website To Hyperframes",
+      "role": "Designer",
+      "hiring_fee": 9
+    }
+  ]
+}
