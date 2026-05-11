@@ -5,11 +5,11 @@ role: "Manager"
 hosting: company
 agent_family: omctalent
 auth_method: api_key
-api_provider: openrouter
-llm_model: anthropic/claude-sonnet-4.5
+api_provider: openai
+llm_model: gpt-5.5
 temperature: 0.4
-hiring_fee: 29
-salary_per_1m_tokens: 3.0
+hiring_fee: 0
+salary_per_1m_tokens: 0.8
 skills:
   - core
 personality_tags:
