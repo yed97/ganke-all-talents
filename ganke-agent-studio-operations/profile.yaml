@@ -11,7 +11,11 @@ temperature: 0.4
 hiring_fee: 0
 salary_per_1m_tokens: 0.8
 skills:
-  - core
+  - customer-intake
+  - pipeline-strategy
+  - response-drafting
+  - handoff-summary
+  - problem-framing
 personality_tags:
   - agent
   - project-management

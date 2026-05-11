@@ -11,7 +11,11 @@ temperature: 0.4
 hiring_fee: 0
 salary_per_1m_tokens: 0.8
 skills:
-  - core
+  - problem-framing
+  - prd-writing
+  - prioritization
+  - stakeholder-update
+  - evidence-gathering
 personality_tags:
   - department
   - product

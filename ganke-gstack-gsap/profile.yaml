@@ -11,7 +11,11 @@ temperature: 0.4
 hiring_fee: 0
 salary_per_1m_tokens: 0.8
 skills:
-  - core
+  - technical-scoping
+  - implementation-planning
+  - quality-verification
+  - risk-review
+  - design-briefing
 personality_tags:
   - gstack
   - gsap

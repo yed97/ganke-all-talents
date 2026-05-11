@@ -11,7 +11,11 @@ temperature: 0.4
 hiring_fee: 0
 salary_per_1m_tokens: 1.0
 skills:
-  - core
+  - technical-scoping
+  - implementation-planning
+  - quality-verification
+  - risk-review
+  - creative-technical-brief
 personality_tags:
   - department
   - unity

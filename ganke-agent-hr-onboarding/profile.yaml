@@ -11,7 +11,11 @@ temperature: 0.4
 hiring_fee: 0
 salary_per_1m_tokens: 0.5
 skills:
-  - core
+  - design-briefing
+  - interface-specification
+  - visual-qa
+  - implementation-handoff
+  - problem-framing
 personality_tags:
   - agent
   - specialized

@@ -11,7 +11,11 @@ temperature: 0.4
 hiring_fee: 0
 salary_per_1m_tokens: 0.5
 skills:
-  - core
+  - task-framing
+  - execution-handoff
+  - verification-gate
+  - status-reporting
+  - ops
 personality_tags:
   - ops
   - managed-agent
